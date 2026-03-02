@@ -3,7 +3,7 @@
  */
 
 
-package com.mycompany.prueba;
+package prueba;
 public class Prueba extends ImpNomCant {
 public static void main(String[] args) {
 printCuenta ("SergioS",24);
