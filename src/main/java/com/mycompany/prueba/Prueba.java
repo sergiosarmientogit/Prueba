@@ -6,6 +6,6 @@
 package com.mycompany.prueba;
 public class Prueba extends ImpNomCant {
 public static void main(String[] args) {
-printCuenta ("Sergio",24);
+printCuenta ("SergioS",24);
 }
 }
